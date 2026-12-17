@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102a43">
+  <meta name="description" content="Actuarial Science Hub — academic resources for Actuarial Science students at Tom Mboya University.">
+  <title>Actuarial Science Hub | SOATMU</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="Actuarial Science Hub home">
+        <span class="brand-mark">AH</span>
+        <span><strong>ACTUARIAL SCIENCE HUB</strong><small>Tom Mboya University · SOATMU</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav id="mainNav">
+        <a href="#resources">Resources</a>
+        <a href="#about">About</a>
+        <a href="#support">Academic Support</a>
+        <a class="nav-admin" href="mailto:soatmu@example.com?subject=Actuarial%20Hub%20Administration">Admin contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-content">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> THE SOATMU ACADEMIC RESOURCE CENTRE</span>
+        <h1>Learn. Practise.<br><em>Excel.</em></h1>
+        <p class="hero-copy">A central library of actuarial science learning materials, examination papers, CATs and revision resources for Tom Mboya University students.</p>
+        <a class="hero-link" href="#resources">Explore academic resources <span>→</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-symbol">∑</div>
+        <div class="float-card card-a"><span>01</span> EXAM PAPERS</div>
+        <div class="float-card card-b"><span>02</span> CATs & NOTES</div>
+        <div class="float-card card-c"><span>03</span> REVISION</div>
+      </div>
+    </section>
+
+    <section class="stats-strip" aria-label="Portal features">
+      <div><strong id="unitCount">50</strong><span>Academic units</span></div>
+      <div><strong>2020+</strong><span>Archive coverage</span></div>
+      <div><strong>24/7</strong><span>Open access</span></div>
+      <div><strong>Free</strong><span>Student access</span></div>
+    </section>
+
+    <section class="resource-section section-wrap" id="resources">
+      <div class="section-heading">
+        <div><span class="section-kicker">RESOURCE LIBRARY</span><h2>Find your learning material</h2></div>
+        <p>Search by unit code, topic, keyword, year or resource type.</p>
+      </div>
+
+      <div class="search-panel">
+        <label class="search-label" for="searchInput">SEARCH THE RESOURCE LIBRARY</label>
+        <div class="search-row">
+          <div class="search-box">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="searchInput" type="search" placeholder="Try “MAC 102”, “probability”, “2024”..." autocomplete="off">
+            <button id="clearSearch" class="clear-search" type="button" aria-label="Clear search" hidden>×</button>
+            <div id="suggestions" class="suggestions" role="listbox" hidden></div>
+          </div>
+          <button id="searchButton" class="primary-button" type="button">Search resources</button>
+        </div>
+        <div class="filters">
+          <label>Unit code
+            <select id="unitFilter"><option value="">All units</option></select>
+          </label>
+          <label>Resource type
+            <select id="categoryFilter">
+              <option value="">All resource types</option>
+              <option>Past Papers</option><option>CATs</option><option>Lecture Notes</option>
+              <option>Revision Materials</option><option>Other Academic Resources</option>
+            </select>
+          </label>
+          <label>Year
+            <select id="yearFilter"><option value="">All years</option></select>
+          </label>
+          <button id="resetFilters" class="reset-button" type="button">Reset filters ↺</button>
+        </div>
+        <div class="search-hint"><span>TIP</span> Try a topic such as <button class="keyword-chip" data-query="probability">probability</button>, <button class="keyword-chip" data-query="statistics">statistics</button> or <button class="keyword-chip" data-query="regression">regression</button>.</div>
+      </div>
+
+      <div class="results-heading">
+        <div><h3>Available resources</h3><p id="resultsSummary" aria-live="polite">Loading resource catalogue…</p></div>
+        <label class="sort-control">Sort by
+          <select id="sortFilter"><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="unit">Unit code</option><option value="title">Title</option></select>
+        </label>
+      </div>
+      <div id="resourceGrid" class="resource-grid" aria-live="polite">
+        <div class="loading-card">Loading resources…</div>
+      </div>
+      <div id="emptyState" class="empty-state" hidden>
+        <div class="empty-icon">⌕</div><h3>No matching resources</h3>
+        <p>Try another keyword or clear one or more filters.</p>
+        <button id="emptyReset" class="secondary-button" type="button">Clear search and filters</button>
+      </div>
+    </section>
+
+    <section class="unit-section">
+      <div class="section-wrap">
+        <div class="section-heading light-heading">
+          <div><span class="section-kicker">ACADEMIC DIRECTORY</span><h2>Browse by unit code</h2></div>
+          <p>Select a unit to narrow the resource library.</p>
+        </div>
+        <div id="unitDirectory" class="unit-directory"></div>
+      </div>
+    </section>
+
+    <section class="about-section section-wrap" id="about">
+      <div class="about-mark">∑</div>
+      <div><span class="section-kicker">ABOUT THE HUB</span><h2>One organised space for actuarial learning.</h2>
+        <p>Actuarial Science Hub is an academic resource initiative supporting students at Tom Mboya University. It brings approved learning materials together in one searchable, accessible location.</p>
+      </div>
+    </section>
+
+    <section class="support-band" id="support">
+      <div><span class="section-kicker">MISSING A RESOURCE?</span><h2>Help us improve the library.</h2><p>Contact the SOATMU academic team to report a broken link or suggest a resource for inclusion.</p></div>
+      <a href="mailto:soatmu@example.com?subject=Actuarial%20Hub%20Resource%20Request" class="light-button">Contact SOATMU <span>→</span></a>
+    </section>
+  </main>
+
+  <footer><div class="footer-inner"><div class="brand footer-brand"><span class="brand-mark">AH</span><span><strong>ACTUARIAL SCIENCE HUB</strong><small>Tom Mboya University · SOATMU</small></span></div><p>Academic resources for student learning and development.</p><span class="copyright">© <span id="currentYear"></span> SOATMU</span></div></footer>
+</body>
+</html>

@@ -1,0 +1,202 @@
+[
+  {
+    "code": "BEC 111",
+    "title": "Micro Economics"
+  },
+  {
+    "code": "BEC 121",
+    "title": "Macro Economics"
+  },
+  {
+    "code": "MAC 102",
+    "title": "Fundamentals of Actuarial Mathematics I"
+  },
+  {
+    "code": "MAC 104",
+    "title": "Linear Models and Forecasting"
+  },
+  {
+    "code": "MAC 107",
+    "title": "Introduction to Actuarial Science"
+  },
+  {
+    "code": "MAS 101",
+    "title": "Descriptive Statistics"
+  },
+  {
+    "code": "MAS 102",
+    "title": "Probability and Distribution Theory I"
+  },
+  {
+    "code": "MAS 103",
+    "title": "Introduction to Probability Theory"
+  },
+  {
+    "code": "MIT 101",
+    "title": "Basic Concepts of IT"
+  },
+  {
+    "code": "MIT 102",
+    "title": "Handling Data"
+  },
+  {
+    "code": "MMA 100",
+    "title": "Basic Mathematics"
+  },
+  {
+    "code": "MMA 101",
+    "title": "Analytical Geometry"
+  },
+  {
+    "code": "MMA 102",
+    "title": "Calculus 1"
+  },
+  {
+    "code": "MMA 103",
+    "title": "Linear Algebra I"
+  },
+  {
+    "code": "MAC 201",
+    "title": "Financial Mathematics I"
+  },
+  {
+    "code": "MAC 203",
+    "title": "Fundamentals of Actuarial Mathematics II"
+  },
+  {
+    "code": "MAC 206",
+    "title": "Actuarial Mathematics I"
+  },
+  {
+    "code": "MAC 210",
+    "title": "Investment and Assets Management I"
+  },
+  {
+    "code": "MAS 201",
+    "title": "Sample Surveys"
+  },
+  {
+    "code": "MAS 202",
+    "title": "Principles of Statistical Inference"
+  },
+  {
+    "code": "MAS 203",
+    "title": "Economic Statistics"
+  },
+  {
+    "code": "MAS 204",
+    "title": "Demography and Social Statistics"
+  },
+  {
+    "code": "MIT 201",
+    "title": "Statistical Computing I"
+  },
+  {
+    "code": "MIT 202",
+    "title": "Data Management"
+  },
+  {
+    "code": "MMA 200",
+    "title": "Calculus II"
+  },
+  {
+    "code": "MMA 201",
+    "title": "Linear Algebra II"
+  },
+  {
+    "code": "MMA 202",
+    "title": "Vector Analysis"
+  },
+  {
+    "code": "MMA 216",
+    "title": "Multivariate Calculus"
+  },
+  {
+    "code": "MAC 300",
+    "title": "Financial Mathematics II"
+  },
+  {
+    "code": "MAC 302",
+    "title": "Methods of Actuarial Investigations"
+  },
+  {
+    "code": "MAC 303",
+    "title": "Actuarial Mathematics II"
+  },
+  {
+    "code": "MAC 304",
+    "title": "Actuarial Life Contingencies I"
+  },
+  {
+    "code": "MAC 305",
+    "title": "Pension Mathematics"
+  },
+  {
+    "code": "MAC 306",
+    "title": "Financial Economics"
+  },
+  {
+    "code": "MAS 303",
+    "title": "Estimation Theory"
+  },
+  {
+    "code": "MAS 304",
+    "title": "Test of Hypothesis"
+  },
+  {
+    "code": "MAS 305",
+    "title": "Stochastic Processes I"
+  },
+  {
+    "code": "MAS 317",
+    "title": "Industrial Attachment"
+  },
+  {
+    "code": "MIT 302",
+    "title": "Statistical Computing II"
+  },
+  {
+    "code": "MIT 303",
+    "title": "Computers Applied to Mathematics"
+  },
+  {
+    "code": "MMA 300",
+    "title": "Real Analysis I"
+  },
+  {
+    "code": "MMA 301",
+    "title": "Ordinary Differential Equations I"
+  },
+  {
+    "code": "MMA 303",
+    "title": "Complex Analysis I"
+  },
+  {
+    "code": "MAC 403",
+    "title": "Actuarial Life Contingencies II"
+  },
+  {
+    "code": "MAC 405",
+    "title": "Investment and Asset Management II"
+  },
+  {
+    "code": "MAC 407",
+    "title": "Principles of Financial Management"
+  },
+  {
+    "code": "MAC 409",
+    "title": "Project in Actuarial Science"
+  },
+  {
+    "code": "MAC 415",
+    "title": "Survival Analysis"
+  },
+  {
+    "code": "MIT 401",
+    "title": "Bayesian Modelling"
+  },
+  {
+    "code": "MMA 405",
+    "title": "Partial Differential Equation I"
+  }
+]
